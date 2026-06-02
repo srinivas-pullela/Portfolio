@@ -1,6 +1,6 @@
 # <div align="center">
 
-# 🚀 Srinivas Pullela - Java Full Stack Developer Portfolio
+# 🚀 Srinivas - Java Full Stack Developer Portfolio
 
 # </div>
 
@@ -35,7 +35,6 @@
 - [Accessibility](#accessibility)
 - [Future Enhancements](#future-enhancements)
 - [Contributing](#contributing)
-- [License](#license)
 - [Contact & Connect](#contact--connect)
 
 ---
@@ -205,9 +204,9 @@ Team Collaboration████████████░░░░░░  80%
 
 ## 🎓 Education
 
-| Institution           | Program                                                       | Status             |
-| --------------------- | ------------------------------------------------------------- | ------------------ |
-| **[University Name]** | Bachelor of Science - Software Engineering / Computer Science | Currently Pursuing |
+| Institution                                        | Program                                 | Status             |
+| -------------------------------------------------- | --------------------------------------- | ------------------ |
+| **Visvesvaraya Technological University-Belagavi** | Bachelor Engineering / Computer Science | Recently Graduated |
 
 **Key Focus Areas:**
 
@@ -626,27 +625,6 @@ While this is a personal portfolio, I welcome suggestions and feedback!
 - Test changes before submitting PR
 - Maintain backward compatibility
 - Update documentation as needed
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
-
-### **MIT License Summary**
-
-You are free to:
-
-- ✅ Use this portfolio as a template for your own
-- ✅ Modify and customize the design
-- ✅ Distribute copies to others
-- ✅ Use commercially (with proper attribution)
-
-**With the condition that:**
-
-- 📋 Include original copyright and license notices
-
----
 
 ## 📞 Contact & Connect
 
